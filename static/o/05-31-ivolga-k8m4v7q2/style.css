@@ -100,3 +100,13 @@ body:has(#home:not([hidden])) .site-footer{display:none}
 #home .function-link:focus-visible{outline-color:#227b49}
 #home ::selection{background:#d4eadd;color:#143b27}
 @media(min-width:1050px) and (max-height:760px){#home .card-title{padding-bottom:7px}#home .card-title .system-icon{width:32px}}
+
+.object-update{display:grid;grid-template-columns:auto 1fr;gap:4px 24px;align-items:start;margin:0 0 22px;padding:17px 22px;background:var(--soft);border-radius:var(--radius);line-height:1.55}
+.object-update strong{grid-row:span 2;color:var(--green)}
+.object-update span{min-width:0}
+#modes{scroll-margin-top:100px}
+@media(max-width:740px){.object-update{grid-template-columns:1fr;padding:15px 17px}.object-update strong{grid-row:auto}}
+@media(max-width:480px){
+  .table-wrap.mode-temperatures table{min-width:0;font-size:13px;width:100%}
+  .table-wrap.mode-temperatures :is(th,td){padding:9px 4px;white-space:normal}
+}
